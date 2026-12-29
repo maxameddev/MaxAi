@@ -1,0 +1,15 @@
+﻿.card {
+  margin: 12px 0;
+  padding: 16px 18px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--surface);
+  overflow-wrap: anywhere;
+}
+.card strong { font-size: 13px; color: var(--accent); }
+.card p { white-space: pre-wrap; }
+.card small, .rating { color: var(--muted); }
+.rating { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+.rating button { gap: 7px; padding: 0 12px; font-size: 14px; border: 1px solid var(--line); }
+.rating button[aria-pressed="true"] { background: var(--hover); color: var(--accent); border-color: var(--accent); }
+.rating button:disabled { opacity: .6; }

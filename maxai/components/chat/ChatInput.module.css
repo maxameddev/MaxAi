@@ -1,0 +1,54 @@
+﻿.composer {
+  display: flex;
+  align-items: center;
+  gap: clamp(8px, 1.5vw, 16px);
+  padding: 9px 10px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface);
+  transition: border-color 180ms;
+}
+
+.composer:focus-within {
+  border-color: var(--accent);
+}
+
+.composer button {
+  flex: 0 0 40px;
+  min-width: 0;
+  min-height: 36px;
+  border-radius: 9px;
+}
+
+.attach {
+  color: var(--accent);
+  background: var(--hover);
+}
+
+.divider {
+  flex: 0 0 1px;
+  height: 21px;
+  background: var(--line);
+}
+
+.composer textarea {
+  field-sizing: content;
+  flex: 1 1 0;
+  min-width: 0;
+  min-height: 24px;
+  max-height: min(168px, 30dvh);
+  padding: 0;
+  font-size: 16px;
+  line-height: 24px;
+  overflow-y: auto;
+}
+
+.send {
+  color: white;
+  background: var(--blue);
+}
+
+.send:enabled:hover {
+  color: white;
+  background: #184dc7;
+}
