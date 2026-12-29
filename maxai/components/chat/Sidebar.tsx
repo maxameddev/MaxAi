@@ -1,7 +1,8 @@
 ﻿"use client";
 
 import { useEffect, useRef, useState } from "react";
-import { Clock, MessageSquare, Plus, Search, Sparkle, Sparkles, Trash2, UserRound, X } from "lucide-react";
+import Image from "next/image";
+import { Clock, MessageSquare, Plus, Search, Trash2, UserRound, X } from "lucide-react";
 import { genreOptions } from "../../lib/genres";
 
 export type ChatSummary = { id: string; title: string; updatedAt: string };
@@ -131,7 +132,7 @@ export default function Sidebar({ chats, active, select, remove, preferences, sa
     <>
       <nav className="rail" aria-label="Chat navigation">
         <button className="logo" aria-label="Open sidebar" title="Open sidebar" onClick={open}>
-          <Sparkles size={26} />
+          <Image src="/icon.png" width={38} height={38} alt="" unoptimized />
         </button>
         <button aria-label="New Chat" title="New Chat" onClick={() => select(null)}>
           <Plus size={22} />
@@ -146,7 +147,7 @@ export default function Sidebar({ chats, active, select, remove, preferences, sa
         onClick={event => { if (event.target === drawer.current) close(); }}>
         <nav className="drawer" aria-label="Chats">
           <div className="drawer-brand">
-            <Sparkle size={30} />MaxAI
+            <Image src="/icon.png" width={42} height={42} alt="" unoptimized />MaxAI
             <button aria-label="Collapse sidebar" onClick={close}><X size={23} /></button>
           </div>
           <label className="drawer-search">

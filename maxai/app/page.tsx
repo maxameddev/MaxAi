@@ -1,6 +1,7 @@
 ﻿"use client";
 
 import { useEffect, useRef, useState } from "react";
+import Image from "next/image";
 import { Chat, useChat } from "@ai-sdk/react";
 import { DefaultChatTransport, type UIMessage } from "ai";
 import { chatTitle } from "@/lib/chatTitle";
@@ -163,7 +164,10 @@ export default function Home() {
         preferences={genres} save={save} more={page ? more : undefined} />
       <main>
         <header>
-          MaxAI
+          <span className="header-brand">
+            <Image src="/icon.png" width={36} height={36} alt="" unoptimized />
+            MaxAI
+          </span>
           <ThemeToggle dark={dark} toggle={() => setDark(!dark)} />
         </header>
         <div key={viewKey} className={chat ? "content conversation" : "content"}>
