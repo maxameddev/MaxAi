@@ -202,8 +202,7 @@ footer { text-align: center; padding: 15px 8px; font-size: 14px; }
   align-items: center;
 }
 .drawer-brand { font-size: 22px; font-weight: 700; gap: 10px; letter-spacing: -.5px; }
-.header-brand { display: flex; align-items: center; gap: 4px; }
-.drawer-link, .genres button { color: var(--accent); }
+.drawer-brand > svg, .drawer-link, .genres button { color: var(--accent); }
 .drawer-brand button { margin-left: auto; margin-right: -10px; }
 .drawer-search {
   gap: 10px;
